@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uday Kumar N. — Full-Stack Developer &amp; Game Developer</title>
+  <meta name="description" content="Personal portfolio of Uday Kumar N., MCA student aspiring to be a Full-Stack Developer and Game Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- SECTION 1: Navigation Header -->
+  <header class="header" id="header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Go to home">
+        <span class="brand-logo">UK</span>
+        <span class="brand-name">Uday Kumar N.</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn-primary nav-cta nav-cta-desktop">Let's Talk</a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" class="nav-link mobile-link active">Home</a>
+      <a href="#about" class="nav-link mobile-link">About</a>
+      <a href="#skills" class="nav-link mobile-link">Skills</a>
+      <a href="#projects" class="nav-link mobile-link">Projects</a>
+      <a href="#experience" class="nav-link mobile-link">Experience</a>
+      <a href="#contact" class="nav-link mobile-link">Contact</a>
+      <a href="#contact" class="btn btn-primary mobile-link" style="margin-top: 6px;">Let's Talk</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 2: Hero / Home -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">HELLO, I'M</p>
+          <h1 class="hero-name">Uday Kumar N.</h1>
+          <h2 class="hero-role">Full-Stack Developer &amp; Game Developer</h2>
+          <p class="hero-intro">
+            I am an MCA student passionate about technology, creative problem-solving, web development and game development. I enjoy building modern digital experiences, responsive websites and interactive applications. My goal is to become a professional Full-Stack Developer and Game Developer.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Work
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="7" x2="17" y2="17"></line><polyline points="17 7 17 17 7 17"></polyline></svg>
+            </a>
+            <a href="assets/Uday_Kumar_N_CV.pdf" download class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Download CV
+            </a>
+          </div>
+
+          <div class="hero-tech-strip" aria-label="Core technologies">
+            <span class="tech-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C98269" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              HTML / CSS / JS
+            </span>
+            <span class="tech-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C98269" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              Python &amp; MySQL
+            </span>
+            <span class="tech-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C98269" stroke-width="2"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg>
+              Game Dev
+            </span>
+            <span class="tech-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C98269" stroke-width="2"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path></svg>
+              AI Tools
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Decorative Botanical Leaf Top Right -->
+          <svg class="botanical-svg botanical-top-right" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 105C42 78 65 52 96 16" stroke="#C98269" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M52 72C40 55 44 38 62 34C64 52 60 66 52 72Z" fill="#E8B9A5" fill-opacity="0.45" stroke="#C98269" stroke-width="1.1"/>
+            <path d="M72 48C66 32 76 20 92 22C90 36 82 46 72 48Z" fill="#E8B9A5" fill-opacity="0.4" stroke="#C98269" stroke-width="1.1"/>
+            <path d="M44 82C60 80 74 72 78 58C62 60 50 68 44 82Z" fill="#E8B9A5" fill-opacity="0.35" stroke="#C98269" stroke-width="1.1"/>
+          </svg>
+
+          <div class="portrait-circle">
+            <img src="assets/profile.png" alt="Uday Kumar N. portrait" class="portrait-img" />
+          </div>
+
+          <!-- Decorative Botanical Leaf Bottom Left -->
+          <svg class="botanical-svg botanical-bottom-left" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M84 84C60 64 38 42 16 14" stroke="#C98269" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M50 54C34 56 22 46 20 32C36 32 46 42 50 54Z" fill="#E8B9A5" fill-opacity="0.4" stroke="#C98269" stroke-width="1.1"/>
+            <path d="M64 68C64 52 54 40 40 38C40 54 50 64 64 68Z" fill="#E8B9A5" fill-opacity="0.35" stroke="#C98269" stroke-width="1.1"/>
+          </svg>
+
+          <div class="availability-card">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="availability-text">Open to Opportunities</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: About Me -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid reveal">
+        <div class="workspace-card" aria-label="Developer workspace illustration">
+          <svg viewBox="0 0 420 290" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: auto;">
+            <path d="M70 250V145C70 67.68 132.68 5 210 5C287.32 5 350 67.68 350 145V250H70Z" fill="#F7F2EC"/>
+            <rect x="44" y="210" width="332" height="14" rx="7" fill="#C98269"/>
+            <rect x="78" y="224" width="12" height="54" rx="4" fill="#B16C54"/>
+            <rect x="330" y="224" width="12" height="54" rx="4" fill="#B16C54"/>
+            <rect x="128" y="198" width="164" height="12" rx="6" fill="#252321"/>
+            <rect x="142" y="102" width="136" height="96" rx="10" fill="#252321"/>
+            <rect x="150" y="110" width="120" height="80" rx="6" fill="#FCFAF7"/>
+            <rect x="164" y="124" width="44" height="6" rx="3" fill="#C98269"/>
+            <rect x="164" y="138" width="84" height="5" rx="2.5" fill="#E8B9A5"/>
+            <rect x="176" y="150" width="66" height="5" rx="2.5" fill="#D8CFC4"/>
+            <rect x="176" y="162" width="52" height="5" rx="2.5" fill="#E8B9A5"/>
+            <rect x="164" y="174" width="32" height="5" rx="2.5" fill="#C98269"/>
+            <rect x="82" y="176" width="28" height="34" rx="5" fill="#E8B9A5"/>
+            <path d="M110 184H116C120.418 184 124 187.582 124 192C124 196.418 120.418 200 116 200H110" stroke="#C98269" stroke-width="4" stroke-linecap="round"/>
+            <path d="M312 180H350L344 210H318L312 180Z" fill="#C98269"/>
+            <path d="M331 180C331 154 316 138 302 128C320 132 332 146 331 180Z" fill="#8DA087"/>
+            <path d="M331 180C334 150 348 134 364 126C346 136 336 152 331 180Z" fill="#7A8E74"/>
+            <path d="M331 178C331 146 333 122 331 106C326 126 326 150 331 178Z" fill="#9CAF95"/>
+          </svg>
+        </div>
+
+        <div>
+          <span class="section-label">ABOUT ME</span>
+          <h2 class="section-title">Crafting Code. Creating Experiences.</h2>
+          <p class="about-text">
+            I am <strong>Uday Kumar N.</strong>, an MCA student at Chanakya University with a strong enthusiasm for Full-Stack Development and Game Development. I completed my BCA at Nagarjuna College of Management Studies (2025–2026), building a solid foundation in programming, web engineering, and database systems.
+          </p>
+          <p class="about-text">
+            Whether designing a responsive website or experimenting with interactive game mechanics, I focus on clean code, thoughtful UI/UX, and creative problem-solving that turns ideas into reliable digital experiences.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-label">Current Degree</div>
+              <div class="stat-value">MCA Student</div>
+              <div class="stat-detail">Chanakya University</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Core Focus</div>
+              <div class="stat-value">Full-Stack &amp; Games</div>
+              <div class="stat-detail">Web &amp; Interactive Apps</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Status</div>
+              <div class="stat-value">Open to Work</div>
+              <div class="stat-detail">Internships &amp; Roles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Skills & Services -->
+    <section id="skills" class="section">
+      <div class="container reveal">
+        <div class="section-header-center">
+          <span class="section-label">WHAT I DO</span>
+          <h2 class="section-title">Skills &amp; Services</h2>
+          <p class="section-subtitle">
+            Combining modern web engineering, responsive design principles, and interactive game development to build engaging digital products.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3>Website Development</h3>
+            <p>Building clean, semantic, and reliable web applications using modern frontend and backend technologies focused on performance and maintainability.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg>
+            </div>
+            <h3>Game Development</h3>
+            <p>Designing interactive mechanics, engaging gameplay loops, and creative digital worlds that blend programming logic with storytelling.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <h3>Responsive Website Design</h3>
+            <p>Crafting thoughtful, accessible interfaces that adapt seamlessly across desktop, tablet, and mobile screens with editorial clarity.</p>
+          </div>
+        </div>
+
+        <h3 class="skills-subheading">Technical Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg></div><div><div class="skill-name">HTML</div><div class="skill-cat">Frontend</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5"></circle><circle cx="17.5" cy="10.5" r=".5"></circle><circle cx="8.5" cy="7.5" r=".5"></circle><circle cx="6.5" cy="12.5" r=".5"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg></div><div><div class="skill-name">CSS</div><div class="skill-cat">Styling</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"></path><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path></svg></div><div><div class="skill-name">JavaScript</div><div class="skill-cat">Language</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg></div><div><div class="skill-name">Python</div><div class="skill-cat">Backend / ML</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg></div><div><div class="skill-name">MySQL</div><div class="skill-cat">Database</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="3" x2="6" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg></div><div><div class="skill-name">Git</div><div class="skill-cat">Version Control</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg></div><div><div class="skill-name">UI/UX Design</div><div class="skill-cat">Design</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><rect x="2" y="6" width="20" height="12" rx="2"></rect></svg></div><div><div class="skill-name">Game Development</div><div class="skill-cat">Interactive</div></div></div>
+          <div class="skill-card"><div class="skill-icon-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path></svg></div><div><div class="skill-name">AI Tools</div><div class="skill-cat">Productivity</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Featured Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container reveal">
+        <div class="section-header-center">
+          <span class="section-label">PORTFOLIO</span>
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-subtitle">
+            A curated showcase of academic and technical projects. Additional slots are structured for effortless updates as new builds are completed.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-preview" style="background-color: #E8B9A5;">
+              <span class="project-badge">Academic / Technical Project</span>
+              <div class="project-preview-icon">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Diabetes Prediction System</h3>
+              <p>A technical project focused on predicting diabetes risk from patient health metrics, built to apply analytical thinking, data processing, and software engineering principles.</p>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">Machine Learning</span>
+                <span class="project-tag">Data Analysis</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/udaykumarn79" target="_blank" rel="noreferrer" class="project-link">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview" style="background-color: #E3D5CA;">
+              <span class="project-badge">Optional — Confirm Before Publishing</span>
+              <div class="project-preview-icon">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Apple TV+ Inspired Streaming Application</h3>
+              <p>A sleek, responsive media browsing interface inspired by modern streaming platforms. Included as an editable slot ready for your confirmation and live links.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML / CSS</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Responsive UI</span>
+              </div>
+              <div class="project-links">
+                <span class="project-link-muted">Links pending confirmation</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview" style="background-color: #DDD3C8;">
+              <span class="project-badge">Editable Project Slot</span>
+              <div class="project-preview-icon">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path><line x1="12" y1="11" x2="12" y2="17"></line><line x1="9" y1="14" x2="15" y2="14"></line></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Next Full-Stack or Game Project</h3>
+              <p>Easily add another web application or game development showcase by duplicating a card inside <code>index.html</code>.</p>
+              <div class="project-tags">
+                <span class="project-tag">Full-Stack</span>
+                <span class="project-tag">Game Dev</span>
+              </div>
+              <div class="project-links">
+                <span class="project-link-muted">Ready for your next build</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Experience & Education -->
+    <section id="experience" class="section">
+      <div class="container reveal">
+        <div class="section-header-center">
+          <span class="section-label">JOURNEY</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+          <p class="section-subtitle">
+            My academic foundation and practical development experience shaping my path as a Full-Stack and Game Developer.
+          </p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot-row">
+              <div class="timeline-dot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              </div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-type">Experience</div>
+              <h3>Internship</h3>
+              <div class="timeline-org">Eduphonix Solutions</div>
+              <div class="timeline-period">Dates to be added</div>
+              <p>Hands-on industry exposure contributing to real-world workflows, technical problem-solving, and collaborative development.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot-row">
+              <div class="timeline-dot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="20" x2="22" y2="20"></line></svg>
+              </div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-type">Experience</div>
+              <h3>Freelance Website Development</h3>
+              <div class="timeline-org">Independent</div>
+              <div class="timeline-period">Ongoing</div>
+              <p>Designing and developing responsive, user-friendly websites tailored to individual and project requirements.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot-row">
+              <div class="timeline-dot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-type">Education</div>
+              <h3>MCA</h3>
+              <div class="timeline-org">Chanakya University</div>
+              <div class="timeline-period">Currently Pursuing</div>
+              <p>Advancing expertise in full-stack software development, algorithms, databases, and interactive application design.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot-row">
+              <div class="timeline-dot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              </div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-type">Education</div>
+              <h3>BCA</h3>
+              <div class="timeline-org">Nagarjuna College of Management Studies</div>
+              <div class="timeline-period">2025 – 2026</div>
+              <p>Built strong foundations in programming, web technologies, database management systems, and software engineering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container reveal">
+        <div class="section-header-center">
+          <span class="section-label">GET IN TOUCH</span>
+          <h2 class="section-title">Let's Build Something Amazing Together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card contact-intro">
+            <h3>Let's Connect</h3>
+            <p>
+              I am open to internships, freelance web projects, collaborations, and entry-level opportunities in Full-Stack and Game Development. Feel free to reach out anytime.
+            </p>
+          </div>
+
+          <form class="contact-card" id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group full">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" placeholder="Project or opportunity" />
+              </div>
+              <div class="form-group full">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Send Message
+            </button>
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="contact-card">
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <div class="contact-info-label">Email</div>
+                  <a href="mailto:udaykumarn79@gmail.com" class="contact-info-value">udaykumarn79@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </div>
+                <div>
+                  <div class="contact-info-label">LinkedIn</div>
+                  <a href="https://www.linkedin.com/in/uday-kumar-n-881108334/" target="_blank" rel="noreferrer" class="contact-info-value">linkedin.com/in/uday-kumar-n-881108334</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div>
+                  <div class="contact-info-label">GitHub</div>
+                  <a href="https://github.com/udaykumarn79" target="_blank" rel="noreferrer" class="contact-info-value">github.com/udaykumarn79</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 8: Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#home" class="brand">
+            <span class="brand-logo">UK</span>
+            <span class="brand-name">Uday Kumar N.</span>
+          </a>
+          <p class="footer-tagline">
+            MCA Student passionate about building clean web applications and interactive game experiences.
+          </p>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="footer-socials">
+          <a href="mailto:udaykumarn79@gmail.com" class="social-icon-btn" aria-label="Email">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/uday-kumar-n-881108334/" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="https://github.com/udaykumarn79" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="GitHub">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="year">2026</span> Uday Kumar N. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
